@@ -85,7 +85,7 @@ Member, IEEE Systems Council (2025 – Present)
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmed-3411&theme=algolia" alt="Ahmed-3411" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedTmersal&theme=algolia" alt="ahmedTmersal" />
 </p>
 
 ### 🤝🏻 &nbsp;Connect with Me
